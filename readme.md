@@ -45,7 +45,7 @@ To run this project effectively in Visual Studio Code, ensure you have the follo
 Open your terminal (or VS Code Integrated Terminal) and run:
 
 ```bash
-git clone 
+git clone https://github.com/AkshayHarits/sensor-data-anomaly-detection.git
 cd Sensor-Data-Analytics
 ```
 
